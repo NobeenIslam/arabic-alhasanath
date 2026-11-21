@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import Image from 'next/image';
 import { Navigation } from '@/components/layout/Navigation';
 import { Footer } from '@/components/layout/Footer';
 import { FloatingContact } from '@/components/layout/FloatingContact';
@@ -59,6 +60,21 @@ export const SiteShell = ({ children, isNavSolidAtTop }: SiteShellProps) => (
         </a>
       }
       copyright={footerData.copyright}
+      credit={
+        <a
+          href={footerData.credit.link.href}
+          target="_blank"
+          rel="noopener"
+          className="group inline-flex items-center gap-2"
+        >
+          {footerData.credit.prefix}
+          <Image
+            src={footerData.credit.logo}
+            alt={footerData.credit.link.name}
+            className="h-5 w-auto opacity-80 transition-opacity group-hover:opacity-100"
+          />
+        </a>
+      }
     />
     <FloatingContact
       href={floatingContactData.href}

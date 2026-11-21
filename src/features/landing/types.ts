@@ -1,3 +1,4 @@
+import type { StaticImageData } from 'next/image';
 import type { NavLink } from '@/components/layout/Navigation';
 
 export type WordmarkContent = {
@@ -22,6 +23,7 @@ export type FooterContent = {
   tagline: string;
   whatsapp: NavLink;
   copyright: string;
+  credit: { prefix: string; link: NavLink; logo: StaticImageData };
 };
 
 export type Verse = {

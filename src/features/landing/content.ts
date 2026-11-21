@@ -1,3 +1,4 @@
+import sitesakeLogo from '@/assets/sitesake-logo-white.png';
 import { SITE_NAME } from '@/lib/constants/site.constants';
 import { homeSection } from '@/lib/constants/routes.constants';
 import { WHATSAPP_URL } from '@/lib/constants/contact.constants';
@@ -265,4 +266,9 @@ export const footerData: FooterContent = {
   tagline: 'Online Arabic lessons with Ustādh Abu Hasnath',
   whatsapp: { name: 'WhatsApp 07828 559720', href: WHATSAPP_URL },
   copyright: `© ${new Date().getFullYear()} ${SITE_NAME}`,
+  credit: {
+    prefix: 'Website by',
+    link: { name: 'SiteSake', href: 'https://sitesake.co.uk/' },
+    logo: sitesakeLogo,
+  },
 };
