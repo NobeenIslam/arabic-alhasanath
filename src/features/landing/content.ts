@@ -69,7 +69,7 @@ export const heroData: HeroContent = {
     'Online',
     'Weekend lessons',
     '1-on-1 or small groups',
-    '£25 / hour, less in groups',
+    '£25 / hour, £10 in groups',
   ],
 };
 
@@ -140,12 +140,13 @@ export const pricesData: PricesContent = {
   },
   groups: {
     title: 'Small groups',
-    price: 'On request',
+    price: '£10',
+    unit: 'per person/hr',
     features: [
       'Groups of 3 to 5 students',
       'Grouped by level',
     ],
-    note: 'Priced to suit your group, for less than the 1-on-1 hourly rate. Ustādh Abu Hasnath will agree the best arrangement with you, depending on group size and availability.',
+    note: '*Pairs are £12.50 per person/hr.',
   },
 };
 
@@ -234,7 +235,7 @@ export const getStartedData: GetStartedContent = {
     lessonTypeLegend: 'Lesson type',
     lessonTypes: {
       'one-to-one': { label: '1-on-1', price: '£25/hr' },
-      group: { label: 'Small group', price: 'price on request' },
+      group: { label: 'Small group', price: '£10/hr per person' },
     },
     preferredTimesLabel: 'Preferred weekend times',
     optionalLabel: '(optional)',

@@ -3,7 +3,7 @@ import { siteConfig } from '@/lib/site-config';
 export const SchemaMarkup = () => {
   const priceValidUntil = `${new Date().getFullYear()}-12-31`;
   const description =
-    'Private online Arabic tuition with Ustādh Abu Hasnath for beginners, Dars-i-Nizami students and graduates. 1-on-1 at £25/hr, small groups on request.';
+    'Private online Arabic tuition with Ustādh Abu Hasnath for beginners, Dars-i-Nizami students and graduates. 1-on-1 at £25/hr or small groups at £10/hr per person.';
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -77,14 +77,23 @@ export const SchemaMarkup = () => {
             '@type': 'Course',
             name: 'Small-group online Arabic lessons',
             description:
-              'Online Arabic lessons in groups of 3 to 5 students at your level, with Ustādh Abu Hasnath. Price on request.',
+              'Online Arabic lessons in groups of 3 to 5 students at your level, with Ustādh Abu Hasnath. £10/hr per person.',
             provider: {
               '@id': `${siteConfig.url}/#organization`,
             },
             offers: {
               '@type': 'Offer',
               category: 'Paid',
+              price: '10',
+              priceCurrency: 'GBP',
               availability: 'https://schema.org/InStock',
+              priceValidUntil,
+              priceSpecification: {
+                '@type': 'UnitPriceSpecification',
+                price: '10',
+                priceCurrency: 'GBP',
+                unitCode: 'HUR',
+              },
             },
             hasCourseInstance: {
               '@type': 'CourseInstance',

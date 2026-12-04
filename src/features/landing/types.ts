@@ -83,6 +83,7 @@ export type PricesContent = {
   groups: {
     title: string;
     price: string;
+    unit: string;
     features: string[];
     note: string;
   };
